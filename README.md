@@ -1,22 +1,8 @@
-
-
-<!--
-**ektakumari22/ektakumari22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 # Hi, I'm Ekta Kumari 👋
 
-💻 Aspiring Software Engineer
-🚀 Backend Developer | Full-Stack Developer
-🌱 Learning Java, Spring Boot, React, AI & Cloud
-🎯 Building projects that solve real-world problems.
+🚀  Software Engineer focused on **Backend Development, Full-Stack Applications, and AI**.
+
+**Tech Stack:** Java • Spring Boot • React • Node.js • MongoDB • SQL • Git
+
+Currently building production-ready projects while sharpening my skills in **DSA, System Design, and Cloud Computing**.
+
